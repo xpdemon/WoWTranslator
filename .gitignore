@@ -1,0 +1,67 @@
+# --- OS cruft ---
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+Icon?
+
+# --- Python / packaging ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+.eggs/
+*.spec           # PyInstaller spec files
+
+# --- Virtual envs ---
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# --- Build / dist / release artifacts ---
+build/
+dist/
+release/
+dist/**/*.exe
+dist/**/*.dll
+*.whl
+*.zip
+*.7z
+*.tar
+*.tar.gz
+
+# --- Caches & tooling ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+.cache/
+.ipynb_checkpoints
+*.swp
+*.swo
+
+# --- Logs & temp ---
+logs/
+*.log
+*.tmp
+*.bak
+*.orig
+
+# --- App local config (ne pas versionner les configs machine) ---
+config_ocr.json
+
+# --- IDE / éditeur ---
+.vscode/
+.idea/
+*.code-workspace
+
+# --- Docker ---
+.env
+docker-compose.override.yml

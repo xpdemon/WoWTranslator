@@ -1,0 +1,7 @@
+pyinstaller>=6.3
+mss
+pillow
+pytesseract
+requests
+keyboard
+pyperclip
