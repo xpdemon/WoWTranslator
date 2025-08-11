@@ -5,3 +5,6 @@ pytesseract
 requests
 keyboard
 pyperclip
+pyttsx3
+pywin32
+piper-tts
